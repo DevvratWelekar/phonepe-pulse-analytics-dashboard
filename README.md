@@ -33,13 +33,26 @@ Open the local URL shown by Streamlit, usually `http://localhost:8501`.
 ## Project Files
 
 ```text
-app.py                 Streamlit dashboard
-dashboard_utils.py     Charts and formatting helpers
-phonepe_data.py        Data loading and parsing
-PhonePay.pbix          Power BI report
-requirements.txt       Python dependencies
-tests/                 Unit tests
-data/cache/            Downloaded data cache
+PhonePe-Pulse-Dashboard/
+├── .streamlit/
+│   └── config.toml
+├── data/
+│   └── cache/
+│       └── data/
+│           ├── aggregated/
+│           │   ├── transaction/country/india/
+│           │   └── user/country/india/
+│           └── map/
+│               ├── transaction/hover/country/india/
+│               └── user/hover/country/india/
+├── tests/
+│   └── test_phonepe_data.py
+├── app.py
+├── dashboard_utils.py
+├── phonepe_data.py
+├── PhonePay.pbix
+├── README.md
+└── requirements.txt
 ```
 
 ## Data Source
